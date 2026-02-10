@@ -8,7 +8,7 @@ Projet data analytics end-to-end.
 - Tableau (Visualisation & dashboard)
 
 ## Pipeline
-1. Scraping / ingestion produits
+1. Ingestion produits
 2. Stockage Snowflake (RAW → STAGING → ANALYTICS)
 3. Modélisation dbt (sources, staging, marts)
 4. Tests qualité (dbt test)
