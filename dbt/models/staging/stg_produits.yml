@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_produits
+    description: "Produits nettoyés issus des fichiers bruts Diptyque"
+
+    columns:
+      - name: product_id
+        description: "Identifiant produit stable (basé sur le nom)"
+        tests:
+          - not_null
+          - unique
+
+      - name: nom_produit
+        description: "Nom du produit"
+        tests:
+          - not_null
+
+      - name: categorie
+        description: "Catégorie principale du produit"
+        tests:
+          - not_null
+
+      - name: prix
+        description: "Prix du produit en euros"
+        tests:
+          - not_null
+
+      - name: quantite
+        description: "Format ou quantité du produit"

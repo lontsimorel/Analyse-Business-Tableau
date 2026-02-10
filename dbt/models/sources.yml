@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+  - name: raw
+    database: DIPTYQUE_DW
+    schema: RAW
+    description: "Données brutes issues du web scraping Diptyque"
+
+    tables:
+      - name: produits
+        description: "Liste brute de tous les produits Diptyque"
+
+      - name: parfums
+        description: "Produits de type parfum (brut)"
+
+      - name: bougies_maison
+        description: "Produits bougies et maison (brut)"
+
+      - name: bain_corps
+        description: "Produits bain et corps (brut)"
+
+      - name: decoration
+        description: "Produits décoration (brut)"
